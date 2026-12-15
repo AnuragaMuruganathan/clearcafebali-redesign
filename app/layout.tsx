@@ -17,12 +17,16 @@ const gordita = localFont({
   display: "swap",
 });
 
+// The picture in link previews has to load from wherever this build is served, even before the domain moves.
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const sharePicture = `${host ? `https://${host}` : SITE_URL}/img/evening-bamboo.webp`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Clear Cafe, Ubud: fresh, delicious, healthy food",
   description: "Vegetarian, vegan, raw and pescatarian food in a garden cafe in the heart of Ubud, Bali. Open daily 8:00 to 23:00 on Jl. Hanoman.",
   alternates: { canonical: "/" },
-  openGraph: { siteName: "Clear Cafe", locale: "en", type: "website", images: [{ url: "/img/evening-bamboo.webp", width: 800, height: 600 }] },
+  openGraph: { siteName: "Clear Cafe", locale: "en", type: "website", images: [{ url: sharePicture, width: 800, height: 600 }] },
   twitter: { card: "summary_large_image" },
 };
 
