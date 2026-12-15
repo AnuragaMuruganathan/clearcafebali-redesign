@@ -1,0 +1,70 @@
+{
+  "site": "clearcafebali",
+  "originalUrl": "https://clearcafebali.com/",
+  "originalDomain": "clearcafebali.com",
+  "siteType": "single-page",
+  "industry": "cafe",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Gordita (the brand web font; the logo lettering is an image)",
+    "allowed": [
+      "Gordita"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#6cbd45",
+      "#ae218d"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "$behaviour": "non-sticky | sticky | reveal-on-scroll-up",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "$sectionsFitOneScreen": "single-page (only on single-page sites) | true | false",
+    "exemptSelectors": [],
+    "$exemptSelectors": "CSS selectors of sections allowed to be taller than one screen, e.g. long blog posts"
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "$scrollAnimations": "none | subtle | rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": [
+      "#97 Biophilic Design"
+    ],
+    "layout": [
+      "#62 Asymmetric Grid",
+      "#79 Kinetic Grid"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#71 Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "Green and magenta are the two brand hues; lime, plum and orchid are the logo's own tints of them."
+  ]
+}

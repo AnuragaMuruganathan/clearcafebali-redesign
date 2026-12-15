@@ -1,0 +1,631 @@
+@import "tailwindcss";
+
+/* Colours are sampled from the Clear Cafe logo file. */
+@theme {
+  --color-lime: #8fc742;
+  --color-lime-soft: #a4d069;
+  --color-leaf: #6cbd45;
+  --color-magenta: #ae218d;
+  --color-plum: #702061;
+  --color-orchid: #c567a9;
+  --color-ink: #182319;
+  --color-moss: #48553f;
+  --color-paper: #fbfaf5;
+  --color-mint: #eaf3d8;
+
+  --font-sans: var(--font-gordita), system-ui, sans-serif;
+
+  --text-lead: clamp(1.125rem, 1.35vw, 1.3rem);
+  --text-title: clamp(2.1rem, 4vw, 3.6rem);
+  --text-display: clamp(2.65rem, 5.1vw, 5.2rem);
+
+  --text-hero: min(7.4vw - 13px, 12.2svh);
+
+  --ease-door: cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+:root {
+  --header-h: 72px;
+  --gutter: clamp(18px, 3.6vw, 52px);
+  --footer-h: auto;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --footer-h: 124px;
+  }
+}
+
+html {
+  color-scheme: light;
+  scroll-padding-top: var(--header-h);
+  background: var(--color-paper);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+h3 {
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--color-magenta);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* the box around these fields carries the outline */
+.search-box input:focus-visible,
+.booking-name input:focus-visible {
+  border-radius: 0;
+  outline: none;
+}
+.booking-send:focus-visible {
+  outline-offset: -8px;
+}
+
+.on-dark :focus-visible,
+.on-dark:focus-visible {
+  outline-color: #fff;
+}
+
+button,
+a,
+input,
+select {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+@layer components {
+  /* Each section fills the space under the header, so a menu click always lands on one whole section. */
+  @media (min-width: 1024px) {
+    .screen {
+      min-height: max(35rem, calc(100svh - var(--header-h)));
+    }
+    /* the last section shares its screen with the footer */
+    .last-frame {
+      min-height: calc(100svh - var(--header-h) - var(--footer-h));
+    }
+  }
+
+  /* Hero: a revolving door of logo-shaped panels */
+  .ring-stage {
+    --w: clamp(150px, 44vw, 210px);
+    --h: calc(var(--w) * 1.5);
+    min-height: calc(var(--h) + 24px);
+    perspective: 1300px;
+  }
+  @media (min-width: 1024px) {
+    .ring-stage {
+      --h: min(62svh, 37vw);
+      --w: calc(var(--h) * 0.62);
+      perspective: 1800px;
+    }
+  }
+  .ring-3d {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform-style: preserve-3d;
+  }
+  @media (min-width: 1024px) {
+    .ring-3d {
+      left: 63%;
+    }
+  }
+  .ring-item {
+    position: absolute;
+    left: calc(var(--w) / -2);
+    top: calc(var(--h) / -2);
+    width: var(--w);
+    height: var(--h);
+    transform-style: preserve-3d;
+    /* ten doors: half a door divided by tan(18deg) is the distance from the hinge */
+    transform: rotateY(var(--a)) translateZ(calc(var(--w) * 1.56));
+  }
+  .door-face {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    clip-path: url(#door-ring);
+    backface-visibility: hidden;
+  }
+  .door-back {
+    transform: rotateY(180deg);
+  }
+
+  /* 3D scenes: the canvas covers the flat version of its section once it is drawn */
+  .stage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 450ms;
+  }
+  [data-stage="on"] > .stage {
+    opacity: 1;
+  }
+  [data-stage] .flat {
+    transition: opacity 450ms;
+  }
+  [data-stage="on"] .flat {
+    opacity: 0;
+    /* stays solid until the scene in front of it has mostly appeared */
+    transition-delay: 250ms;
+    pointer-events: none;
+  }
+  [data-stage="on"] .gate {
+    clip-path: none !important;
+  }
+  .turntable[data-stage="on"] {
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+  }
+  .turntable[data-stage="on"]:active {
+    cursor: grabbing;
+  }
+  .map-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 8px;
+    padding: 0.2rem 0.65rem;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Menu: doors that lean into each other with an even 5px joint, however wide they open */
+  .shelf-door {
+    --lean: 0px;
+    perspective: 1500px;
+    transition: flex-grow 650ms var(--ease-door);
+  }
+  .shelf-turn {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transition: transform 900ms var(--ease-door);
+  }
+  .shelf-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+  }
+  #dishes {
+    --lean: 0px;
+  }
+  @media (min-width: 1024px) {
+    #dishes,
+    .shelf-door {
+      --lean: clamp(44px, 4.4vw, 72px);
+    }
+    .shelf-a {
+      clip-path: polygon(0 0, calc(100% - var(--lean)) 0, 100% 100%, 0 100%);
+    }
+    .shelf-b {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, var(--lean) 100%);
+    }
+  }
+
+  .nav-link {
+    background: linear-gradient(currentColor, currentColor) 0 calc(100% - 9px) / 0 3px no-repeat;
+    transition:
+      background-size 350ms var(--ease-door),
+      color 200ms;
+  }
+  .nav-link:hover,
+  .nav-link[aria-current] {
+    background-size: 100% 3px;
+  }
+
+  /* Buttons lean like the doorway. The shape sits on ::before so focus rings are never clipped. */
+  .btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.7rem 2rem 0.7rem 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: var(--btn-fg);
+    transition: color 200ms;
+  }
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 10px;
+    background: var(--btn-bg);
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 100%, 0 100%);
+    transition:
+      clip-path 260ms var(--ease-door),
+      background-color 200ms;
+  }
+  .btn:hover::before {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+  .btn-ink {
+    --btn-bg: var(--color-ink);
+    --btn-fg: #fff;
+  }
+  .btn-magenta {
+    --btn-bg: var(--color-magenta);
+    --btn-fg: #fff;
+  }
+  .btn-paper {
+    --btn-bg: var(--color-paper);
+    --btn-fg: var(--color-ink);
+  }
+  .btn-lime {
+    --btn-bg: var(--color-lime);
+    --btn-fg: var(--color-ink);
+  }
+
+  .link {
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+    transition: text-underline-offset 180ms var(--ease-door);
+  }
+  .link:hover {
+    text-underline-offset: 0.16em;
+  }
+
+  .chip {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 12px;
+    background: #fff;
+    padding: 0.4rem 1rem 0.4rem 0.8rem;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.2;
+    transition:
+      background-color 180ms,
+      color 180ms;
+  }
+  .chip:hover {
+    background: var(--color-lime-soft);
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-selected="true"] {
+    background: var(--color-ink);
+    color: #fff;
+  }
+  .chip img {
+    border-radius: 99px;
+    background: #fff;
+  }
+
+  /* Booking board: rows of colour planes with 5px joints, all sharing one label column */
+  .booking {
+    --label: 100%;
+  }
+  /* when a mistake moves the focus here, the question above stays in view */
+  .booking input {
+    scroll-margin-top: 7rem;
+  }
+  .booking-row,
+  .booking-name {
+    display: grid;
+  }
+  .booking-label {
+    display: block;
+    padding: 1rem var(--gutter) 0.6rem;
+    font-size: var(--text-lead);
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  @media (min-width: 640px) {
+    .booking {
+      --label: calc(var(--gutter) + clamp(7.6rem, 10.4vw, 10rem));
+    }
+    .booking-row,
+    .booking-name {
+      grid-template-columns: var(--label) 1fr;
+      min-height: clamp(76px, 11svh - 4px, 116px);
+    }
+    .booking-label {
+      align-self: stretch;
+      align-content: center;
+      padding: 0.5rem 0.5rem 0.5rem var(--gutter);
+    }
+  }
+
+  /* the cafe table from above, with one plate for each guest */
+  .booking-table {
+    position: relative;
+    display: grid;
+    width: clamp(168px, min(17vw, 28svh), 320px);
+    aspect-ratio: 1;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-plum);
+  }
+  .booking-plate {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 18%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--color-paper) 52%, var(--color-lime) 54% 60%, var(--color-paper) 62%);
+    transition:
+      transform 620ms var(--ease-door),
+      opacity 260ms;
+  }
+  .step {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: none;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--color-ink);
+    color: #fff;
+    transition:
+      background-color 200ms,
+      transform 200ms var(--ease-door);
+  }
+  .step:hover {
+    background: var(--color-plum);
+  }
+  .step:active {
+    transform: scale(0.94);
+  }
+  .step[aria-disabled="true"] {
+    background: transparent;
+    box-shadow: inset 0 0 0 2px var(--color-ink);
+    color: var(--color-ink);
+    cursor: default;
+  }
+
+  .booking-day {
+    position: relative;
+    display: grid;
+    min-height: 76px;
+  }
+  .booking-day input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .booking-day > span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    background: var(--color-lime-soft);
+    font-size: 1rem;
+    line-height: 1.2;
+    pointer-events: none;
+    transition:
+      background-color 200ms,
+      color 200ms;
+  }
+  @media (hover: hover) {
+    .booking-day:hover > span {
+      background: var(--color-mint);
+    }
+  }
+  .booking-day input:checked + span,
+  .booking-day input[data-on] + span {
+    background: var(--color-magenta);
+    color: #fff;
+  }
+  .booking-day input:focus-visible + span,
+  .booking-slats:has(:focus-visible) {
+    outline: 3px solid var(--color-ink);
+    outline-offset: -6px;
+  }
+  .booking-day input:checked:focus-visible + span,
+  .booking-day input[data-on]:focus-visible + span {
+    outline-color: #fff;
+  }
+
+  /* time: slats that stand up around the chosen half hour */
+  .booking-slats {
+    position: relative;
+    display: flex;
+    flex: 1;
+    height: 58px;
+    align-items: stretch;
+    gap: 3px;
+  }
+  .booking-slats:has(:focus-visible) {
+    outline-offset: 5px;
+  }
+  .booking-slats > span {
+    flex: 1;
+    border-radius: 2px;
+    transform-origin: 50% 100%;
+    transition:
+      transform 320ms var(--ease-door),
+      background-color 160ms;
+  }
+  .booking-slats > input {
+    position: absolute;
+    inset: -8px 0;
+    width: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+
+  .booking-name {
+    background: var(--color-paper);
+  }
+  .booking-name input {
+    min-width: 0;
+    height: 50px;
+    margin: 0 var(--gutter) 1.3rem;
+    border-bottom: 2px solid var(--color-ink);
+    background: transparent;
+    font-size: clamp(1.4rem, 2vw, 1.9rem);
+    font-weight: 500;
+    outline: none;
+  }
+  .booking-name:has(input:focus-visible) {
+    box-shadow: inset 0 0 0 3px var(--color-magenta);
+  }
+  .booking-send {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 72px;
+    place-items: center;
+    overflow: hidden;
+    padding: 0 2.2rem;
+    background: var(--color-ink);
+    color: #fff;
+  }
+  /* the logo's lean slides across on hover */
+  .booking-send::before {
+    content: "";
+    position: absolute;
+    inset: 0 -20px 0 0;
+    z-index: -1;
+    background: var(--color-plum);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20px 100%);
+    transform: translateX(102%);
+    transition: transform 420ms var(--ease-door);
+  }
+  @media (hover: hover) {
+    .booking-send:hover::before {
+      transform: translateX(-20px);
+    }
+  }
+  @media (min-width: 640px) {
+    .booking-name input {
+      align-self: center;
+      margin: 0 1.5rem 0 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .booking * {
+      transition: none;
+    }
+  }
+}
+
+/* Native dialogs open and close like a door being raised. */
+dialog {
+  max-width: none;
+  max-height: none;
+  overscroll-behavior: contain;
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 180ms,
+    transform 180ms,
+    overlay 180ms allow-discrete,
+    display 180ms allow-discrete;
+}
+dialog[open] {
+  opacity: 1;
+  transform: none;
+  transition-duration: 320ms;
+  transition-timing-function: var(--ease-door);
+}
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+dialog::backdrop {
+  background: rgb(24 35 25 / 0.72);
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .garden-zoom {
+    animation: garden-zoom 9s linear both;
+  }
+}
+@keyframes garden-zoom {
+  from {
+    transform: scale(1.1);
+  }
+}
+
+.scroll-row {
+  scrollbar-width: none;
+}
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}

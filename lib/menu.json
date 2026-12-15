@@ -1,0 +1,1955 @@
+[
+ {
+  "slug": "margherita-pizza",
+  "name": "Margherita Pizza",
+  "price": "75K",
+  "desc": "Pineapple, tomato, basil and mozzarella with homemade tomato sauce",
+  "img": null,
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "seafood-pizza",
+  "name": "Seafood Pizza",
+  "price": "85K",
+  "desc": "Marinated tiger shrimp, tuna, pineapple, mushroom, basil & mozzarella with homemade tomato sauce",
+  "img": "seafood-pizza.webp",
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tuna-sandwich",
+  "name": "Tuna Sandwich",
+  "price": "75K",
+  "desc": "Marinated grilled tuna with avocado, lettuce, tomato & cucumber pickle. Served with French Fries",
+  "img": null,
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tuna-barbeque",
+  "name": "Tuna Barbeque",
+  "price": "85K",
+  "desc": "Marinated grilled tuna with homemade barbeque sauce on a bed of sautéed vegetable. Served with French fries",
+  "img": "tuna-barbeque.webp",
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "seafood-spaghetti",
+  "name": "Seafood Spaghetti",
+  "price": "80K",
+  "desc": "Marinated tuna and shrimp in a rich Clear’s homemade tomato sauce, topped with parmesan cheese",
+  "img": "seafood-spaghetti.webp",
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "mexican-fiesta-salad",
+  "name": "Mexican Fiesta Salad",
+  "price": "70K",
+  "desc": "A zesty combination of deliciously seasoned jackfruit, fresh bell peppers, black beans, avo, salsa, guacamole corn chutney & cashew cheese accompanied by our tasty nondairy dressing",
+  "img": null,
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "with Shrimp",
+    "price": 85
+   }
+  ]
+ },
+ {
+  "slug": "avo-toast",
+  "name": "Avo Toast",
+  "price": "50K",
+  "desc": "Homemade fresh toasted topped with guacamole and salsa",
+  "img": null,
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tiger-omellete",
+  "name": "Tiger Omellete",
+  "price": "65K",
+  "desc": "Tiger shrimp, sauteed mushroom, tomatoes & chives. Served with ranchero sauce",
+  "img": null,
+  "section": "locals-choice",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "sushi-roll-in-a-bowl",
+  "name": "Sushi Roll In A Bowl",
+  "price": "70–90K",
+  "desc": "Avocado, edamame, cucumber, carrot, onion, nori, sesame seeds, pickled ginger, wasabi soy dressing, Bali red rice and mixed greens",
+  "img": "sushi-roll-in-a-bowl.webp",
+  "section": "sushi",
+  "fav": true,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Sesame Tuna",
+    "price": 90
+   },
+   {
+    "name": "Sesame Tempe",
+    "price": 70
+   }
+  ]
+ },
+ {
+  "slug": "sunshine-tuna",
+  "name": "Sunshine Tuna",
+  "price": "100K",
+  "desc": "Seared blackened pepper tuna steak in a sweet tamarind sauce with wasabi mashed potatoes and a side of mixed greens",
+  "img": "sunshine-tuna.webp",
+  "section": "seafood",
+  "fav": true,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "bbq-jack",
+  "name": "BBQ Jack",
+  "price": "65K",
+  "desc": "Cashew cheese, BBQ Jackfruit, grilled onion with avocado coleslaw and a lime mustard",
+  "img": "bbq-jack.webp",
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "grilled-veggie-burrito",
+  "name": "Grilled Veggie Burrito",
+  "price": "75–80K",
+  "desc": "Grilled veggies, rice, refried black beans & rancheros in a Clear signature tortilla. Served with salsa & guacamole.",
+  "img": "grilled-veggie-burrito.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Regular (with Cheddar)",
+    "price": 80
+   },
+   {
+    "name": "Vegan (No Cheese)",
+    "price": 75
+   }
+  ]
+ },
+ {
+  "slug": "papua-paya",
+  "name": "Papua Paya",
+  "price": "35K",
+  "desc": "Fresh papaya & lime. Loaded with enzymes and vitamin C, excellent for the skin.",
+  "img": "papua-paya.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "green-clean",
+  "name": "Green Clean",
+  "price": "45K",
+  "desc": "Green papaya, turmeric, ginger, spinach, apple & lime.",
+  "img": "green-clean.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "coconut-kiss",
+  "name": "Coconut Kiss",
+  "price": "40K",
+  "desc": "Crystal clear coconut juice, coconut meat & honey.",
+  "img": "coconut-kiss.webp",
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "mango-twilight-seasonal",
+  "name": "Mango Twilight (Seasonal)",
+  "price": "40K",
+  "desc": "Fresh mango, mylk, irish moss & honey to beautify the skin.",
+  "img": "mango-twilight-seasonal.webp",
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "energizer",
+  "name": "Energizer",
+  "price": "40K",
+  "desc": "Maca & ginger, an amazing twist to naturally stimulate the body's fertility.",
+  "img": null,
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "one-love",
+  "name": "One Love",
+  "price": "45K",
+  "desc": "Passion fruit, mylk & honey, super high in plant sterols.",
+  "img": null,
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "colada-cooler",
+  "name": "Colada Cooler",
+  "price": "35K",
+  "desc": "Fresh coconut juice, pineapple, banana & tangerine.",
+  "img": null,
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "crazy-coconut",
+  "name": "Crazy Coconut",
+  "price": "40K",
+  "desc": "Fresh coconut water, coconut meat, honey and super nutrient spirulina.",
+  "img": null,
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "hot-chocolate",
+  "name": "Hot Chocolate",
+  "price": "35K",
+  "desc": "Rich, thick & creamy.",
+  "img": null,
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "chai-tea",
+  "name": "Chai Tea",
+  "price": "35K",
+  "desc": "The best homemade chai on the planet (we think so hehe).",
+  "img": "chai-tea.webp",
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "twilight-tonic",
+  "name": "Twilight Tonic",
+  "price": "30K",
+  "desc": "Turmeric, honey, lemon & sea salt, a natural liver detoxifier.",
+  "img": "twilight-tonic.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "diamond-detox",
+  "name": "Diamond Detox",
+  "price": "40K",
+  "desc": "Local Bali aloe, fresh mint, ginger, apple, turmeric, honey & sea salt.",
+  "img": "diamond-detox.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "jamu",
+  "name": "Jamu",
+  "price": "30K",
+  "desc": "An ancient medicinal Balinese ayurvedic healer with tamarind, fresh ginger, yellow and white turmeric.",
+  "img": "jamu.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "lemon-drop",
+  "name": "Lemon Drop",
+  "price": "40K",
+  "desc": "Fresh lemon, ginger, irish moss & honey — an amazing natural tonic that stimulates the senses.",
+  "img": "lemon-drop.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "traditional-thai-iced-tea",
+  "name": "Traditional Thai Iced Tea",
+  "price": "30K",
+  "desc": "Made with cashew or dairy milk.",
+  "img": "traditional-thai-iced-tea.webp",
+  "section": "ice-tea",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "hot-lava",
+  "name": "Hot Lava",
+  "price": "40K",
+  "desc": "Raw cacao, cashew mylk & chili. Choice of fresh nut mylk or dairy milk.",
+  "img": null,
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "macchiato",
+  "name": "Macchiato",
+  "price": "30K",
+  "desc": "",
+  "img": null,
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "cappuccino",
+  "name": "Cappuccino",
+  "price": "35K",
+  "desc": "",
+  "img": "cappuccino.webp",
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tropical-twister",
+  "name": "Tropical Twister",
+  "price": "45K",
+  "desc": "Tangerine, pineapple, passion fruit, beetroot — all working to boost the immune system.",
+  "img": "tropical-twister.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "frappacino",
+  "name": "Frappacino",
+  "price": "40K",
+  "desc": "An iced blended rich and creamy cappuccino.",
+  "img": "frappacino.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "espresso",
+  "name": "Espresso",
+  "price": "25K",
+  "desc": "",
+  "img": "espresso.webp",
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "infused-water",
+  "name": "Infused Water",
+  "price": "10K",
+  "desc": "Reverse osmosis water infused with natural essence.",
+  "img": "infused-water.webp",
+  "section": "shakes-kombucha",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Mint",
+    "price": 10
+   },
+   {
+    "name": "Lavender",
+    "price": 10
+   },
+   {
+    "name": "Cucumber",
+    "price": 10
+   }
+  ]
+ },
+ {
+  "slug": "kombucha",
+  "name": "Kombucha",
+  "price": "70K",
+  "desc": "Champagne of the Gods — this fermented tea provides a metabolic kick start, boosts the immune system, balances PH and beautifies the body.",
+  "img": "kombucha.webp",
+  "section": "shakes-kombucha",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Small Bottle (350ml)",
+    "price": 35
+   },
+   {
+    "name": "Wine Bottle (750ml)",
+    "price": 70
+   }
+  ]
+ },
+ {
+  "slug": "nasi-goreng",
+  "name": "Nasi Goreng",
+  "price": "60–70K",
+  "desc": "Fried rice, vegetables, fried egg, candied cashews with homemade sambal.",
+  "img": "nasi-goreng.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Tofu",
+    "price": 60
+   },
+   {
+    "name": "Tuna",
+    "price": 70
+   }
+  ]
+ },
+ {
+  "slug": "milk-shakes",
+  "name": "Milk Shakes",
+  "price": "45K",
+  "desc": "Homemade rich creamy vanilla ice cream & pure Bali honey with wild Bali strawberries.",
+  "img": "milk-shakes.webp",
+  "section": "shakes-kombucha",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": [
+   {
+    "name": "White Strawberry",
+    "price": 45
+   },
+   {
+    "name": "Chocolate Town",
+    "price": 45
+   },
+   {
+    "name": "Matcha",
+    "price": 45
+   },
+   {
+    "name": "Bali Banana",
+    "price": 45
+   },
+   {
+    "name": "Mocha",
+    "price": 45
+   }
+  ]
+ },
+ {
+  "slug": "mylk-shakes",
+  "name": "Mylk Shakes",
+  "price": "50K",
+  "desc": "Locally harvested cashew nut milk & homemade coconut ice cream. A classic, rich & creamy vegan mylk shake.",
+  "img": "milk-shakes.webp",
+  "section": "shakes-kombucha",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": [
+   {
+    "name": "Chocolate",
+    "price": 50
+   },
+   {
+    "name": "Coconut",
+    "price": 50
+   },
+   {
+    "name": "Strawberry",
+    "price": 50
+   }
+  ]
+ },
+ {
+  "slug": "hot-tea",
+  "name": "Hot Tea",
+  "price": "35K",
+  "desc": "Choice of a classic hot tea, all served the same way.",
+  "img": "hot-tea.webp",
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Royal Green",
+    "price": 35
+   },
+   {
+    "name": "Jasmine Queen",
+    "price": 35
+   },
+   {
+    "name": "Ginger (Fresh)",
+    "price": 35
+   },
+   {
+    "name": "Earl Grey",
+    "price": 35
+   },
+   {
+    "name": "Black Night",
+    "price": 35
+   },
+   {
+    "name": "Rosella",
+    "price": 35
+   },
+   {
+    "name": "Midnight Mint",
+    "price": 35
+   },
+   {
+    "name": "Chamomile",
+    "price": 35
+   }
+  ]
+ },
+ {
+  "slug": "dragon-bowl",
+  "name": "Dragon Bowl",
+  "price": "80–100K",
+  "desc": "Served with grilled vegetables, steam spinach, sliced avocado, bean sprouts & organic red rice with mango chutney.",
+  "img": "dragon-bowl.webp",
+  "section": "world-flavors",
+  "fav": true,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Tiger Shrimp",
+    "price": 100
+   },
+   {
+    "name": "Snapper",
+    "price": 95
+   },
+   {
+    "name": "Tuna",
+    "price": 90
+   },
+   {
+    "name": "Vegan (Tofu or Tempe)",
+    "price": 80
+   }
+  ]
+ },
+ {
+  "slug": "nasi-campur",
+  "name": "Nasi Campur",
+  "price": "65–75K",
+  "desc": "A traditional Indonesian dish served around steamed rice with Bail soup and homemade sambal. Vegan — tofu & tempe sate, fried tempe/tofu sweet & sour. Seafood — Tuna sate, fried tuna & shrimp sweet & sour.",
+  "img": "nasi-campur.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Vegan",
+    "price": 65
+   },
+   {
+    "name": "Seafood",
+    "price": 75
+   }
+  ]
+ },
+ {
+  "slug": "black-bean-tacos",
+  "name": "Black Bean Tacos",
+  "price": "65K",
+  "desc": "Black bean, avocado, cabbage, pico de gallo and sunny island sauce.",
+  "img": null,
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "pad-thai",
+  "name": "Pad Thai",
+  "price": "75–90K",
+  "desc": "Rice noodles, roasted peanut, egg & vegetables stir fried in an authentic Thai spicy tamarind sauce.",
+  "img": "pad-thai.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "spicy",
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Tiger Shrimp",
+    "price": 90
+   },
+   {
+    "name": "Vegan, with Tofu",
+    "price": 75
+   }
+  ]
+ },
+ {
+  "slug": "key-lime-sublime-raw-pie",
+  "name": "Key Lime Sublime Raw Pie",
+  "price": "40K",
+  "desc": "A cool tangy cream pie with a touch of spirulina on a cashew coconut crust.",
+  "img": "key-lime-sublime-raw-pie.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "mudslide-raw-pie",
+  "name": "Mudslide Raw Pie",
+  "price": "50K",
+  "desc": "Cashew chocolate cream & cacao inside a chocolatey coconut crust.",
+  "img": "mudslide-raw-pie.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "super-hero-quesadilla",
+  "name": "Super Hero Quesadilla",
+  "price": "40K",
+  "desc": "Served with fries or salad.",
+  "img": null,
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "captain-hooks-tuna-burger",
+  "name": "Captain Hook's Tuna Burger",
+  "price": "50K",
+  "desc": "Served with fries or salad.",
+  "img": "captain-hooks-tuna-burger.webp",
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "bali-banana-cake",
+  "name": "Bali Banana Cake",
+  "price": "35K",
+  "desc": "Locally grown Bali bananas, a classic.",
+  "img": "bali-banana-cake.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "brownie-a-la-mode",
+  "name": "Brownie A-La-Mode",
+  "price": "40K",
+  "desc": "A rich vegan brownie cake made from raw cacao powder, organic palm sugar, cashew milk and walnuts, topped with choice of Clear's homemade vegan coconut ice cream or vanilla ice cream.",
+  "img": "brownie-a-la-mode.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "chocolate-platinum",
+  "name": "Chocolate Platinum",
+  "price": "40K",
+  "desc": "A rich thick creamy chocolate cake.",
+  "img": "chocolate-platinum.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "ice-cream-vanilla-or-vegan-coconut",
+  "name": "Ice Cream (Vanilla or Vegan Coconut)",
+  "price": "35K",
+  "desc": "With sliced Bali strawberries.",
+  "img": "ice-cream-vanilla-or-vegan-coconut.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "raw-chocolate-pie",
+  "name": "Raw Chocolate Pie",
+  "price": "50K",
+  "desc": "3 layers of delicious raw ice cream — chocolate & irish moss with a hint of Bali coffee on a honey nut cashew crust.",
+  "img": "raw-chocolate-pie.webp",
+  "section": "desserts",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "kids-milk-shake",
+  "name": "Kids Milk Shake",
+  "price": "35K",
+  "desc": "Rich creamy vanilla ice cream & pure Bali honey.",
+  "img": "kids-milk-shake.webp",
+  "section": "kids",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Strawberry Train",
+    "price": 35
+   },
+   {
+    "name": "Chocolate Town",
+    "price": 35
+   },
+   {
+    "name": "Vanilla Gorilla",
+    "price": 35
+   },
+   {
+    "name": "Bali Banana",
+    "price": 35
+   }
+  ]
+ },
+ {
+  "slug": "latte",
+  "name": "Latte",
+  "price": "35–40K",
+  "desc": "Choice of fresh dairy milk or nut mylk, iced or hot.",
+  "img": "latte.webp",
+  "section": "hot-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Classico",
+    "price": 35
+   },
+   {
+    "name": "Chocolate",
+    "price": 40
+   },
+   {
+    "name": "Mint",
+    "price": 35
+   },
+   {
+    "name": "Coconut",
+    "price": 40
+   },
+   {
+    "name": "Cinnamon",
+    "price": 35
+   },
+   {
+    "name": "Matcha",
+    "price": 40
+   }
+  ]
+ },
+ {
+  "slug": "old-fashioned-buttermilk-pancakes",
+  "name": "Old Fashioned Buttermilk Pancakes",
+  "price": "40–50K",
+  "desc": "Served with butter and homemade palm sugar syrup, honey, or homemade jam.",
+  "img": "old-fashioned-buttermilk-pancakes.webp",
+  "section": "pancakes",
+  "fav": false,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Plain",
+    "price": 40
+   },
+   {
+    "name": "Blueberry",
+    "price": 50
+   },
+   {
+    "name": "Strawberry",
+    "price": 45
+   },
+   {
+    "name": "Banana Chocolate Chip",
+    "price": 50
+   }
+  ]
+ },
+ {
+  "slug": "buckwheat-pancakes-gluten-free",
+  "name": "Cassava Pancakes (Gluten Free)",
+  "price": "50–55K",
+  "desc": "Served with butter and homemade palm sugar syrup, honey, or homemade jam.",
+  "img": "old-fashioned-buttermilk-pancakes.webp",
+  "section": "pancakes",
+  "fav": false,
+  "diet": [
+   "gluten-free"
+  ],
+  "variants": [
+   {
+    "name": "Plain",
+    "price": 50
+   },
+   {
+    "name": "Blueberry",
+    "price": 55
+   },
+   {
+    "name": "Strawberry",
+    "price": 55
+   },
+   {
+    "name": "Banana Chocolate Chip",
+    "price": 55
+   }
+  ]
+ },
+ {
+  "slug": "veggie-rolls",
+  "name": "Veggie Rolls",
+  "price": "55K",
+  "desc": "8 pcs, with avocado, cucumber, carrot & red pepper, served with wasabi and pickled ginger.",
+  "img": "veggie-rolls.webp",
+  "section": "sushi",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "ikan-asli",
+  "name": "Ikan Asli",
+  "price": "85K",
+  "desc": "Fresh coconut crusted snapper over saffron rice with delicious sesame green beans in a pineapple coconut cream sauce.",
+  "img": "ikan-asli.webp",
+  "section": "seafood",
+  "fav": true,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "fish-chips",
+  "name": "Fish & Chips",
+  "price": "70K",
+  "desc": "Deeply fried Bali snapper with homemade tartar sauce & fries (malt vinegar on request).",
+  "img": "fish-chips.webp",
+  "section": "seafood",
+  "fav": true,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "pimp-pasta",
+  "name": "Pimp Pasta",
+  "price": "95K",
+  "desc": "Marinated tiger shrimp over linguine in a spicy chili tomato sauce topped with parmesan and fresh basil.",
+  "img": "pimp-pasta.webp",
+  "section": "pasta",
+  "fav": true,
+  "diet": [
+   "nut-free",
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "pesto-fettuccine",
+  "name": "Pesto Fettuccine",
+  "price": "80K",
+  "desc": "Clear's homemade pesto, cold pressed olive oil, garlic & parmesan cheese topped with fresh basil.",
+  "img": null,
+  "section": "pasta",
+  "fav": true,
+  "diet": [
+   "vegetarian"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "jamur-fettuccine-alfredo",
+  "name": "Jamur Fettuccine Alfredo",
+  "price": "80K",
+  "desc": "Fresh mushroom & sundried tomatoes in a rich garlic cashew cream, topped with fresh basil & parmesan cheese.",
+  "img": "jamur-fettuccine-alfredo.webp",
+  "section": "pasta",
+  "fav": true,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "buddha-salad",
+  "name": "Buddha Salad",
+  "price": "60K",
+  "desc": "Green papaya, organic greens, avocado, carrot & sliced apples with sesame ginger vinaigrette topped with pumpkin seed. Served with homemade pumpkin crackers.",
+  "img": null,
+  "section": "salads",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "super-salad",
+  "name": "Super Salad",
+  "price": "70K",
+  "desc": "Organic mixed salad, cucumber, tomato, jicama, avocado, Thai cashews & curried pumpkin seeds, choice of cashew lemon dill, orange miso or sesame ginger. Served with homemade pumpkin crackers.",
+  "img": "super-salad.webp",
+  "section": "salads",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "clear-kale-salad",
+  "name": "Clear Kale Salad",
+  "price": "60K",
+  "desc": "Fresh picked kale, jicama, cherry tomatoes, ginger, Thai cashews and spiced pumpkin seeds topped with nutrient rich spirulina. Served with lemon & olive oil dressing or choice of a cashew lemon dill or miso-orange. Served with homemade pumpkin crackers",
+  "img": "clear-kale-salad.webp",
+  "section": "salads",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "indian-lentil-soup",
+  "name": "Indian Lentil Soup",
+  "price": "50K",
+  "desc": "Gently spiced curried lentils with a hint of coconut cream",
+  "img": "indian-lentil-soup.webp",
+  "section": "soups",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "royal-red-fish-curry",
+  "name": "Royal Red Fish Curry",
+  "price": "80K",
+  "desc": "Fresh tuna, mixed vegetables, red rice and mango chutney in a creamy coconut curry.",
+  "img": "royal-red-fish-curry.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "nachos",
+  "name": "Nachos",
+  "price": "80K",
+  "desc": "Corn chips, refried black beans, melted cheddar cheese, fresh salsa and guacamole (sour cream on request)",
+  "img": "nachos.webp",
+  "section": "small-plates",
+  "fav": false,
+  "diet": [
+   "vegetarian"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "majestic-mushrooms",
+  "name": "Majestic Mushrooms",
+  "price": "70K",
+  "desc": "Stuffed with feta, parmesan, sun-dried tomato, garlic & herbs on a bed of wild greens.",
+  "img": "majestic-mushrooms.webp",
+  "section": "small-plates",
+  "fav": true,
+  "diet": [
+   "nut-free",
+   "vegetarian"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "trinity-hummus-plate",
+  "name": "Trinity Hummus Plate",
+  "price": "60K",
+  "desc": "Homemade black bean, roasted red pepper & zucchini tahini with warm pita bread & raw flax crackers.",
+  "img": "trinity-hummus-plate.webp",
+  "section": "small-plates",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "snow-tofu",
+  "name": "Snow Tofu",
+  "price": "70K",
+  "desc": "Coconut crusted tofu with sautéed vegetable & garlic mashed potatoes in a tamarind sauce.",
+  "img": null,
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "vegetarian"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "golden-temple-curry",
+  "name": "Golden Temple Curry",
+  "price": "65K",
+  "desc": "An array of seasonal vegetables, simmered in a fresh chilies coconut cream curry served with saffron rice and mango chutney.",
+  "img": "golden-temple-curry.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "spicy",
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "grilled-quesadilla-tiger-shrimp",
+  "name": "Grilled Quesadilla",
+  "price": "60–90K",
+  "desc": "Served with salsa & guacamole.",
+  "img": "grilled-quesadilla-tiger-shrimp.webp",
+  "section": "world-flavors",
+  "fav": true,
+  "diet": [],
+  "variants": [
+   {
+    "name": "Shrimp with cherry tomatoes and cheddar cheese",
+    "price": 90
+   },
+   {
+    "name": "Feta with sundried tomatoes, cheddar cheese and basil pesto",
+    "price": 80
+   },
+   {
+    "name": "Classic Mexican with cheddar cheese",
+    "price": 60
+   }
+  ]
+ },
+ {
+  "slug": "chili-lime-tiger-burrito",
+  "name": "Chili-lime Tiger Burrito",
+  "price": "95K",
+  "desc": "Tiger shrimp with grilled veggies, cheddar cheese, rice, black beans & our signature rancheros sauce. Served with salsa & guacamole.",
+  "img": null,
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tempe-tacos",
+  "name": "Tempe Tacos",
+  "price": "60K",
+  "desc": "Tempe, black bean, pico de gallo, avocado & cabbage with sunny island sauce.",
+  "img": null,
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "blackened-fish-tacos",
+  "name": "Blackened Fish Tacos",
+  "price": "80K",
+  "desc": "Blackened fish, melted cheese, pico de gallo, salsa, avocado & cabbage with sriraca mayo and cashew sour cream on top",
+  "img": "blackened-fish-tacos.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "greek-salad",
+  "name": "Greek Salad",
+  "price": "65K",
+  "desc": "Organic greens, cucumber, feta, tomato, onion and kalamata olives with a classic vinaigrette.",
+  "img": null,
+  "section": "salads",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "tuna-filet-burger",
+  "name": "Tuna Filet Burger",
+  "price": "85K",
+  "desc": "Fresh seared tuna filet with melted cheddar, grilled onions, sliced tomato, avocado and arugula with tartar sauce on a sesame burger bun.",
+  "img": "tuna-filet-burger.webp",
+  "section": "sandwiches-wraps",
+  "fav": true,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "falafel-pita",
+  "name": "Falafel Pita",
+  "price": "75K",
+  "desc": "Falafel, clear zucchini hummus, tabouli, sauerkraut, diced tomato & cucumber with tzatziki inside a warm pita.",
+  "img": null,
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "breakfast-sandwich",
+  "name": "Breakfast Sandwich",
+  "price": "55K",
+  "desc": "Scramble or fried egg with crispy tempe, melted cheese, tomato and sliced avocado on toasted bread.",
+  "img": "breakfast-sandwich.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "toast-with-butter-and-homemade-jam",
+  "name": "Toast with Butter and Homemade Jam",
+  "price": "20K",
+  "desc": "",
+  "img": null,
+  "section": "sides",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "clear-salad",
+  "name": "Clear Salad",
+  "price": "65K",
+  "desc": "Organic greens with feta, nori, sliced cherry tomatoes, spirulina, cucumber in a lemon olive oil dressing with flaxseed crackers.",
+  "img": null,
+  "section": "salads",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "sliced-avocado-seasonal",
+  "name": "Sliced Avocado (Seasonal)",
+  "price": "25K",
+  "desc": "",
+  "img": null,
+  "section": "sides",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "roasted-potatoes",
+  "name": "Roasted Potatoes",
+  "price": "25K",
+  "desc": "",
+  "img": "roasted-potatoes.webp",
+  "section": "sides",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "ubud-thai-salad",
+  "name": "Ubud Thai Salad",
+  "price": "60K",
+  "desc": "Local young papaya, carrot, peanut, tomatoes in a perfectly spiced in an authentic Thai dressing",
+  "img": "ubud-thai-salad.webp",
+  "section": "salads",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "caesar-salad",
+  "name": "Caesar Salad",
+  "price": "70K",
+  "desc": "Organic fresh romaine, cherry tomato with shredded parmesan & homemade croutons in a classic caesar dressing.",
+  "img": "caesar-salad.webp",
+  "section": "salads",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "grand-puri-salad",
+  "name": "Grand Puri Salad",
+  "price": "65K",
+  "desc": "Wild greens, feta cheese, sliced apple and caramelized cashews featuring Clear's signature dressing.",
+  "img": "grand-puri-salad.webp",
+  "section": "salads",
+  "fav": true,
+  "diet": [
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "open-sesame-salad",
+  "name": "Open Sesame Salad",
+  "price": "80K",
+  "desc": "Falafel, avocado, mung bean sprouts, peppers, carrot, cucumber, red onion, mix greens, red rice, Thai cashew nuts and mix seed in sesame dressing, served with Raw cracker",
+  "img": null,
+  "section": "salads",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "cajun-fish-filet",
+  "name": "Cajun Fish Filet",
+  "price": "90K",
+  "desc": "Market fresh blackened snapper with grilled pineapple and tomato with our special spicy mayo (a must try!).",
+  "img": null,
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "love-burger",
+  "name": "Love Burger",
+  "price": "75K",
+  "desc": "Our homemade veggie burger with melted cheddar, grilled onion, tomato, avocado, arugula with sunny island sauce, served on sesame burger bun or vegan with chapati.",
+  "img": null,
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tlt",
+  "name": "TLT",
+  "price": "65K",
+  "desc": "Grilled tempe, black bean hummus, avocado, julienne carrot, lettuce, tomato with our signature sauce in whole wheat wrap (a vegan BLT).",
+  "img": "tlt.webp",
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "huevos-rancheros",
+  "name": "Huevos Rancheros",
+  "price": "55K",
+  "desc": "Homemade corn tortillas, refried beans, melted cheddar cheese, sunny side eggs with a spicy ranchero sauce, served with fresh salsa & guacamole (hot sauce and sour cream on request).",
+  "img": "huevos-rancheros.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "breakfast-burrito",
+  "name": "Breakfast Burrito",
+  "price": "60K",
+  "desc": "Scrambled eggs, black beans, cheddar cheese & grilled veggies in a whole wheat tortilla served with ranchero sauce, salsa & homemade guacamole (sour cream on request).",
+  "img": "breakfast-burrito.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "om-omelette",
+  "name": "Om Omelette",
+  "price": "65K",
+  "desc": "Feta, sautéed spinach, grilled veggies, sun-dried tomatoes, served with tomato ranchero sauce.",
+  "img": "om-omelette.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "cool-rain",
+  "name": "Cool Rain",
+  "price": "35K",
+  "desc": "100% watermelon juice with a hint of sea salt, nature's electrolyte recharge.",
+  "img": "cool-rain.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "orange-orbit",
+  "name": "Orange Orbit",
+  "price": "35K",
+  "desc": "Freshly squeezed Bali tangerine, high levels of vitamin C.",
+  "img": "orange-orbit.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "moringa",
+  "name": "Moringa",
+  "price": "35K",
+  "desc": "Nature's miracle smoothie — #1 immune boost, 17 essential vitamins & minerals, 7x the vitamin C of oranges, 4x the calcium of milk.",
+  "img": null,
+  "section": "power-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "noni-seasonal",
+  "name": "Noni (Seasonal)",
+  "price": "35K",
+  "desc": "Nature's #1 anti-oxidant & anti-aging fruit on the planet.",
+  "img": null,
+  "section": "power-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "jiaogulan",
+  "name": "Jiaogulan",
+  "price": "35K",
+  "desc": "Southern ginseng — nature's #1 anti-depressant, massive energy boost.",
+  "img": null,
+  "section": "power-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "tropical-fruit-campur",
+  "name": "Tropical Fruit Campur",
+  "price": "45K",
+  "desc": "A healthy array of Bali's fresh seasonal mixed fruits.",
+  "img": "tropical-fruit-campur.webp",
+  "section": "breakfast",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "raw-sprouted-granola-greenola",
+  "name": "Raw Sprouted Granola",
+  "price": "55K",
+  "desc": "Raw sprouted nuts & seeds served with fresh fruits and raw cashew milk.",
+  "img": "raw-sprouted-granola-greenola.webp",
+  "section": "breakfast",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "2-eggs-any-style",
+  "name": "2 Eggs Any Style",
+  "price": "40K",
+  "desc": "With roasted potatoes or toast.",
+  "img": "2-eggs-any-style.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "rockstar-oats",
+  "name": "Rockstar Oats",
+  "price": "40K",
+  "desc": "Irish oatmeal, coconut cream, with fresh bananas and strawberries.",
+  "img": null,
+  "section": "breakfast",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "vegan"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "energy-omelette",
+  "name": "Energy Omelette",
+  "price": "45K",
+  "desc": "Egg white omelette, sautéed spinach, mushroom & tomato; served a la carte.",
+  "img": "energy-omelette.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "california-omelette",
+  "name": "California Omelette",
+  "price": "55K",
+  "desc": "Sliced avocado, fresh tomatoes and melted cheddar cheese.",
+  "img": "california-omelette.webp",
+  "section": "eggs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "island-butterfly",
+  "name": "Island Butterfly",
+  "price": "40K",
+  "desc": "Peanut butter, fresh bananas, mylk, honey, irish moss.",
+  "img": null,
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "strawberry-dream",
+  "name": "Strawberry Dream",
+  "price": "45K",
+  "desc": "Fresh strawberries, mylk, irish moss & honey.",
+  "img": "strawberry-dream.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "orange-julius",
+  "name": "Orange Julius",
+  "price": "35K",
+  "desc": "Fresh tangerine juice, mylk, irish moss & honey, great source of vitamin C.",
+  "img": "orange-julius.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "chocolate-butterfly",
+  "name": "Chocolate Butterfly",
+  "price": "40K",
+  "desc": "Peanut butter, chocolate, mylk, irish moss & honey.",
+  "img": "chocolate-butterfly.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "green-hornet-cooler",
+  "name": "Green Hornet Cooler",
+  "price": "45K",
+  "desc": "Raw cacao, coconut, cashew mylk, spirulina & mint.",
+  "img": "green-hornet-cooler.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "chai-iced-dream",
+  "name": "Chai Iced Dream",
+  "price": "35K",
+  "desc": "Our homemade chai, cashew mylk, with a hint of nutmeg.",
+  "img": "frappacino.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "lucky-lemon",
+  "name": "Lucky Lemon",
+  "price": "35K",
+  "desc": "Lemon & honey with charged water, soothing for the liver.",
+  "img": "orange-julius.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "semangka",
+  "name": "Semangka",
+  "price": "35K",
+  "desc": "Watermelon, pineapple & honey, raises vitamin C and carotenoid levels.",
+  "img": null,
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "chaka-maca",
+  "name": "Chaka Maca",
+  "price": "45K",
+  "desc": "Chocolate, maca, mylk & honey, naturally increases the body's energy level.",
+  "img": "milk-shakes.webp",
+  "section": "blended-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "kids-mylk",
+  "name": "Kids Mylk Shake",
+  "price": "40K",
+  "desc": "Locally harvested cashew nut milk & homemade coconut ice cream. A vegan mylk shake!",
+  "img": "kids-mylk.webp",
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "vegan"
+  ],
+  "variants": [
+   {
+    "name": "Chocolate",
+    "price": 40
+   },
+   {
+    "name": "Coconut",
+    "price": 40
+   },
+   {
+    "name": "Strawberry",
+    "price": 40
+   },
+   {
+    "name": "Banana Monkey",
+    "price": 40
+   }
+  ]
+ },
+ {
+  "slug": "eastern-breeze-ice-tea",
+  "name": "Eastern Breeze Ice Tea",
+  "price": "35K",
+  "desc": "Green tea rich in anti-oxidants, a natural caffeine charge.",
+  "img": "eastern-breeze-ice-tea.webp",
+  "section": "ice-tea",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "jackfruit-nachos",
+  "name": "Jackfruit Nachos",
+  "price": "75–90K",
+  "desc": "Organic tortilla chips, spiced pulled jackfruit, cashew sriracha sour cream, black beans, pico de gallo, salsa, guacamole, coriander, and choice of cashew cheese or cheddar cheese.",
+  "img": "jackfruit-nachos.webp",
+  "section": "small-plates",
+  "fav": true,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": [
+   {
+    "name": "Regular",
+    "price": 75
+   },
+   {
+    "name": "Large",
+    "price": 90
+   }
+  ]
+ },
+ {
+  "slug": "shrimp-tempura-rolls",
+  "name": "Shrimp Tempura Rolls",
+  "price": "85K",
+  "desc": "8 pcs, with fresh avocado and cucumber, topped with sriracha sauce, served with wasabi and pickled ginger",
+  "img": "shrimp-tempura-rolls.webp",
+  "section": "sushi",
+  "fav": true,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "chocolate-matrix",
+  "name": "Chocolate Matrix",
+  "price": "45K",
+  "desc": "Cacao, mint, mylk & spirulina.",
+  "img": "green-hornet-cooler.webp",
+  "section": "frosty-drinks",
+  "fav": false,
+  "diet": [],
+  "variants": []
+ },
+ {
+  "slug": "bali-berry-ice-tea",
+  "name": "Bali Berry Ice Tea",
+  "price": "35K",
+  "desc": "A smooth blend of fresh berries from Bali's fields.",
+  "img": "bali-berry-ice-tea.webp",
+  "section": "ice-tea",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "sunny-bunny-ice-tea",
+  "name": "Sunny Bunny Ice Tea",
+  "price": "35K",
+  "desc": "Local herbs infused with the sun's energy for a refreshing & cooling drink.",
+  "img": null,
+  "section": "ice-tea",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "mangga-mile-seasonal",
+  "name": "Mangga Mile (Seasonal)",
+  "price": "40K",
+  "desc": "Made with fresh Bali mango, excellent for expecting mothers & their babies.",
+  "img": "mangga-mile-seasonal.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "edgy-veggie",
+  "name": "Edgy Veggie",
+  "price": "45K",
+  "desc": "Fresh cabbage, aloe & celery, for guaranteed increased stomach strength.",
+  "img": "edgy-veggie.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "green-giant",
+  "name": "Green Giant",
+  "price": "40K",
+  "desc": "Local greens, celery, lemon & cucumber, loaded with minerals & vitamins.",
+  "img": "edgy-veggie.webp",
+  "section": "juices",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "snoopys-mac-n-cheese",
+  "name": "Snoopy's Mac n' Cheese",
+  "price": "40K",
+  "desc": "Served with fries or salad.",
+  "img": null,
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "tiger-fish-sticks",
+  "name": "Tiger Fish Sticks",
+  "price": "55K",
+  "desc": "Served with fries or salad.",
+  "img": null,
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "go-go-grilled-cheese",
+  "name": "Go-Go Grilled Cheese",
+  "price": "45K",
+  "desc": "Served with fries or salad.",
+  "img": null,
+  "section": "kids",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "glittery-gold",
+  "name": "Glittery Gold",
+  "price": "40K",
+  "desc": "Tangerine, sea salt, aloe & honey, offering tension release & relaxation.",
+  "img": "glittery-gold.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "electro-berry",
+  "name": "Electro Berry",
+  "price": "40K",
+  "desc": "Fresh strawberry, mulberry, lemon, irish moss & ginger, loaded with electrolytes.",
+  "img": "electro-berry.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "super-nova",
+  "name": "Super Nova",
+  "price": "30K",
+  "desc": "Lemonade charged with sea salt & cayenne pepper, surprising to the senses.",
+  "img": "super-nova.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "orchid-seasonal",
+  "name": "Orchid (Seasonal)",
+  "price": "35K",
+  "desc": "Fresh mango, tangerine, lemon & spice, helps to stabilize the body's PH levels.",
+  "img": "orchid-seasonal.webp",
+  "section": "tonics-elixirs",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "rabbit-paradise",
+  "name": "Rabbit Paradise",
+  "price": "65K",
+  "desc": "Organic greens, sprouts, carrots, beets, daikon, avocado, cucumber, pumpkin seed with a lemon dill or orange miso dressing. Served with pumpkin crackers.",
+  "img": "rabbit-paradise.webp",
+  "section": "salads",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "mesopotamia",
+  "name": "Mesopotamia",
+  "price": "75K",
+  "desc": "Falafel, tabouli, cucumber salad & tzatziki with saffron rice and a warm homemade pita.",
+  "img": "mesopotamia.webp",
+  "section": "world-flavors",
+  "fav": false,
+  "diet": [
+   "vegan-option"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "peanut-butter-jelly",
+  "name": "Peanut Butter & Jelly",
+  "price": "40K",
+  "desc": "Homemade peanut butter and jelly on fresh baked bread.",
+  "img": null,
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "vegetarian"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "tom-yum-goong",
+  "name": "Tom Yum Goong",
+  "price": "60K",
+  "desc": "Tiger shrimp, fresh tuna, mushroom, red curry, chili, cherry tomato, lemongrass & lime.",
+  "img": "tom-yum-goong.webp",
+  "section": "soups",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "spicy"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "moon-melt",
+  "name": "Moon Melt",
+  "price": "70K",
+  "desc": "A delicious open faced tuna melt with melted cheddar cheese, grilled onion, avocado, sliced tomato & side arugula.",
+  "img": null,
+  "section": "sandwiches-wraps",
+  "fav": false,
+  "diet": [
+   "nut-free"
+  ],
+  "variants": []
+ },
+ {
+  "slug": "miso-soup",
+  "name": "Miso Soup",
+  "price": "40K",
+  "desc": "Homemade organic miso with seaweed, tofu, scallions & shiitake mushrooms.",
+  "img": "miso-soup.webp",
+  "section": "soups",
+  "fav": false,
+  "diet": [
+   "nut-free",
+   "vegan"
+  ],
+  "variants": []
+ }
+]

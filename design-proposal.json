@@ -1,0 +1,21 @@
+{
+  "site": "clearcafebali",
+  "industry": "cafe",
+  "style": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": ["#97 Biophilic Design"],
+    "layout": ["#62 Asymmetric Grid", "#79 Kinetic Grid"],
+    "interaction": ["#73 Morphing UI", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Gordita"],
+  "palette": ["#6cbd45", "#ae218d"],
+  "hero": "page built like the logo: lime and green colour planes, magenta floor band with three switches, tapered doorway showing food, drinks or garden",
+  "sections": ["doorway hero", "stepped colour planes with garden table", "tessellated dish shelf", "ingredient map of Bali", "doorway that opens into the garden", "seven-door week", "menu-cover quotes in circles", "booking sentence", "magenta base-band footer"],
+  "motifs": ["tapered doorway from the logo outline", "stained-glass colour planes from the printed menu cover"],
+  "components": ["DoorHero", "DishShelf", "SourceMap", "OpeningDoor", "WeekDoors", "BookingSentence"],
+  "header": "non-sticky paper bar, logo left, links and booking right",
+  "footer": "magenta base band with plum logo block and orchid social block",
+  "url": "https://clearcafebali.com",
+  "folder": "D:/AAA/clearcafebali",
+  "date": "2026-12-15"
+}

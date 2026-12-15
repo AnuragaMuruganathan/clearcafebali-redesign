@@ -1,0 +1,372 @@
+{
+ "breakfast-burrito": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "brownie-a-la-mode": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "chocolate-butterfly": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "chocolate-platinum": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "clear-kale-salad": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "cool-rain": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "dragon-bowl": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "golden-temple-curry": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "grand-puri-salad": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "green-clean": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "huevos-rancheros": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "ice-cream-vanilla-or-vegan-coconut": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "ikan-asli": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "jackfruit-nachos": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "latte": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "mangga-mile-seasonal": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "milk-shakes": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "mudslide-raw-pie": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "nasi-campur": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "old-fashioned-buttermilk-pancakes": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "orange-orbit": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "raw-chocolate-pie": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "raw-sprouted-granola-greenola": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "strawberry-dream": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "sunshine-tuna": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "super-salad": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "sushi-roll-in-a-bowl": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "trinity-hummus-plate": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "tropical-fruit-campur": {
+  "w": 640,
+  "h": 640,
+  "widths": [
+   360,
+   720,
+   1080
+  ]
+ },
+ "bahasa-poster": {
+  "w": 640,
+  "h": 706,
+  "widths": [
+   480
+  ]
+ },
+ "chess": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "entrance-garden": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "evening-bamboo": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "floor-seating": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "ganesha": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "garden-above": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "garden-night-wide": {
+  "w": 640,
+  "h": 480,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "garden-table": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "guru-wall": {
+  "w": 640,
+  "h": 290,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "round-door": {
+  "w": 640,
+  "h": 400,
+  "widths": [
+   480,
+   960,
+   1440
+  ]
+ },
+ "spiral-stairs": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "wings-mural": {
+  "w": 640,
+  "h": 853,
+  "widths": [
+   480,
+   960
+  ]
+ }
+}
